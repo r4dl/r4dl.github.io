@@ -129,13 +129,13 @@ h2 {
   font-size: 26px;
 }
 
-/* 44x44 hit area around each glyph; the glyph itself stays 26px */
+/* 39x44 hit area around each 26px glyph: 39px matches the original icon pitch (26px + 13px gap) */
 .ai-symbol,
 .ai-slot {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 44px;
+  min-width: 39px;
   min-height: 44px;
 }
 
