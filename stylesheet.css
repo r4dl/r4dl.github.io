@@ -70,20 +70,25 @@ a {
 
 a:focus,
 a:hover {
-  color: #f09228;
-  text-decoration: none;
+  color: #0b4a94; /* 8.9:1 on white */
+  text-decoration: underline;
 }
 
-/* Reusable style for links to projects that are currently in progress. */
+a:focus-visible {
+  outline: 2px solid #1772d0;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Links to projects that are currently in progress (5.9:1 on white; the text also says so). */
 a.in-progress-link {
-  color: #7f8a96;
-  opacity: 0.8;
+  color: #5a6570;
+  font-style: italic;
 }
 
 a.in-progress-link:focus,
 a.in-progress-link:hover {
-  color: #6f7a86;
-  opacity: 0.95;
+  color: #0b4a94;
 }
 
 body,
@@ -116,7 +121,7 @@ h2 {
 
 .icon-bar {
   display: flex;
-  gap: 13px;
+  gap: 0;
   justify-content: flex-start; /* aligns left */
 }
 
@@ -124,8 +129,17 @@ h2 {
   font-size: 26px;
 }
 
+/* 44x44 hit area around each glyph; the glyph itself stays 26px */
+.ai-symbol,
+.ai-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+}
+
 .ai-symbol {
-  display: inline-block; 
   opacity: 80%;
   transition: transform 0.2s ease-in-out, filter 0.2s ease-in-out;
 }
@@ -135,6 +149,7 @@ h2 {
   transform: scale(1.1);
 }
 
+/* Faded, non-clickable icon for a link a paper doesn't have; keeps the columns aligned. */
 .ai-symbol-hidden {
   opacity: 15%;
 }
@@ -142,6 +157,7 @@ h2 {
 .name {
   padding-top: 20px;
   margin: 0;
+  font-weight: normal;
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 32px;
 }
@@ -163,6 +179,39 @@ a.titleofpaper:hover {color: #ffcc00;} */
   transition: opacity .2s ease-in-out;
   -moz-transition: opacity .2s ease-in-out;
   -webkit-transition: opacity .2s ease-in-out;
+}
+
+/* Teaser video sits over the still and fades in once it is actually playing (see script.js). */
+video.two {
+  height: auto;
+  opacity: 0;
+  pointer-events: none;
+}
+
+video.two.playing {
+  opacity: 1;
+}
+
+.hoverZoomLink {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.hoverZoomLink:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.5) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-symbol,
+  .two,
+  .hoverZoomLink {
+    transition: none;
+  }
+
+  .ai-symbol:hover,
+  .hoverZoomLink:hover {
+    transform: none;
+  }
 }
 
 .fade {
@@ -198,6 +247,37 @@ span.highlight {
   table { width: 100%; table-layout: auto; }
   td { padding: 12px 10px !important; box-sizing: border-box; }
   .one, .two { width: 100%; height: auto; }
+  .icon-bar { gap: 0; }
   table img { max-width: 100%; height: auto; }
   .icon-bar { flex-wrap: wrap; justify-content: center; }
+}
+/* Links on the tinted bio card: #125fb0 is 5.0:1 on #e2e2f7 (default link blue is 3.8:1). */
+.bio-card a {
+  color: #125fb0;
+}
+
+.bio-card a:focus,
+.bio-card a:hover {
+  color: #0b4a94;
+}
+
+.older-news summary {
+  cursor: pointer;
+  color: #1772d0;
+  padding: 12px 0;
+  list-style-position: inside;
+}
+
+.older-news summary:hover {
+  text-decoration: underline;
+}
+
+.older-news summary:focus-visible {
+  outline: 2px solid #1772d0;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.older-news[open] summary {
+  padding-bottom: 8px;
 }

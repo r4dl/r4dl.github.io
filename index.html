@@ -35,6 +35,7 @@
 </head>
 
 <body>
+    <main>
     <table
         style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tbody>
@@ -44,13 +45,13 @@
                     <table
                         style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
                         <tbody>
-                            <tr
+                            <tr class="bio-card"
                                 style="padding: 0px; background: linear-gradient(-90deg, #ffffff, #e2e2f7); border: 1px solid #dcdcdc; border-radius: 10px;">
                                 <td
                                     style="padding:2.5%;width:63%;vertical-align:middle; border-bottom: 1px solid #222222;">
-                                    <p class="name" style="text-align: center; margin: -2pt;">
+                                    <h1 class="name" style="text-align: center; margin: -2pt;">
                                         Lukas Radl
-                                    </p>
+                                    </h1>
                                     <p
                                         style="text-align: center; font-style: italic; color: #555; margin: 3px 0 10px 0;">
                                         Passionate about digitally representing the physical world!
@@ -79,21 +80,21 @@
                                             List</a> of my faculty (top 5% of students).
                                     </p>
                                     <div class="icon-bar" style="justify-content: center;">
-                                        <a class="ai-symbol" href="https://github.com/r4dl" title="GitHub"><i
-                                                class="fab fa-github fa-2x"></i></a>
+                                        <a class="ai-symbol" href="https://github.com/r4dl" title="GitHub" aria-label="GitHub"><i
+                                                class="fab fa-github fa-2x" aria-hidden="true"></i></a>
                                         <a class="ai-symbol"
                                             href="https://scholar.google.com/citations?user=G_0ZsTIAAAAJ&hl=en"
-                                            title="Google Scholar"><i class="fas fa-graduation-cap fa-2x"></i></a>
+                                            title="Google Scholar" aria-label="Google Scholar"><i class="fas fa-graduation-cap fa-2x" aria-hidden="true"></i></a>
                                         <a class="ai-symbol" href="https://www.linkedin.com/in/lradl/"
-                                            title="LinkedIn"><i class="fab fa-linkedin fa-2x"></i></a>
-                                        <a class="ai-symbol" href="mailto:lukas.radl@tugraz.at" title="E-Mail"><i
-                                                class="fas fa-envelope fa-2x"></i></a>
+                                            title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin fa-2x" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="mailto:lukas.radl@tugraz.at" title="E-Mail" aria-label="E-Mail"><i
+                                                class="fas fa-envelope fa-2x" aria-hidden="true"></i></a>
                                         <a class="ai-symbol" href="https://orcid.org/0009-0008-4075-5877"
-                                            title="ORCID"><i class="fab fa-orcid fa-2x"></i></a>
-                                        <a class="ai-symbol" href="https://www.youtube.com/@r4dl" title="YouTube"><i
-                                                class="fab fa-youtube fa-2x"></i></a>
-                                        <a class="ai-symbol" href="https://x.com/rafourdl" title="X"><i
-                                                class="fab fa-x-twitter fa-2x"></i></a>
+                                            title="ORCID" aria-label="ORCID"><i class="fab fa-orcid fa-2x" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="https://www.youtube.com/@r4dl" title="YouTube" aria-label="YouTube"><i
+                                                class="fab fa-youtube fa-2x" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="https://x.com/rafourdl" title="X" aria-label="X"><i
+                                                class="fab fa-x-twitter fa-2x" aria-hidden="true"></i></a>
                                     </div>
                                     <!-- <p style="text-align: center; font-size: 8pt; color: #666; margin-top: 0px; font-style: italic;">
                                 Fun Fact: My YouTube subscriber count is at ~1K because in a previous life, I made artistic renditions of video game footage (watch <a href="https://www.youtube.com/watch?v=wjGAOocqvwo&list=PL6TMW2lQIVLMM-WoW2ASsOaJ7JPrjH2cw" style="text-align: center; font-size: 8pt; margin-top: 0px; font-style: italic;">here</a>)!
@@ -101,9 +102,7 @@
                                 </td>
                                 <td style="padding:2.5%;width:40%;max-width:40%; border-bottom: 1px solid #222222;">
                                     <img style="width: 100%; max-width: 250px; object-fit: cover; border-radius: 50%; margin: 0; box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); transition: transform 0.3s, box-shadow 0.3s;"
-                                        alt="profile photo" src="ims/IMG_0361.JPG" class="hoverZoomLink"
-                                        onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0px 6px 15px rgba(0, 0, 0, 0.5)';"
-                                        onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0px 4px 10px rgba(0, 0, 0, 0.3)';">
+                                        alt="profile photo" src="ims/IMG_0361.JPG" class="hoverZoomLink">
                                 </td>
                             </tr>
                         </tbody>
@@ -149,6 +148,10 @@
                                                     href="https://i3dsymposium.org/2025/">I3D'25</a>.
                                             </span>
                                         </li>
+                                    </ul>
+                                    <details class="older-news">
+                                        <summary>Older news</summary>
+                                        <ul style="padding: 0; margin: 0;">
                                         <li>
                                             <b style="color: #333333;">02/25:</b>
                                             <span style="margin-left: 5px;">
@@ -216,7 +219,9 @@
                                                     University of Technology</a>!
                                             </span>
                                         </li>
-                                    </ul>
+                                        </ul>
+                                    </details>
+                                    
                                 </td>
                             </tr>
                         </tbody>
@@ -242,58 +247,52 @@
                             </tr>
                         </tbody>
                     </table>
-                    <!-- #endregion -->
-                    <table
-                        style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-                        <tbody>
-                            <!-- #region COF -->
-                            <tr onmouseover="setOpacity('cof_gif', '1')" onmouseout="setOpacity('cof_gif', '0')">
-                                <td style="padding:20px;width:25%;vertical-align:middle">
-                                    <div class="one">
-                                        <div class="two" id="cof_gif" style="opacity: 0;">
-                                            <a href="https://r4dl.github.io/CoMe/"><img
-                                                    src="ims/paper_stuff/cof/teaser.gif" width="100%"></a>
-                                        </div>
-                                        <a href="https://r4dl.github.io/CoMe/"><img
-                                                src="ims/paper_stuff/cof/teaser.png" width="100%"></a>
-                                    </div>
-                                </td>
-                                <td width="75%" valign="middle">
-                                    <a href="https://r4dl.github.io/CoMe/"><span class="papertitle">Confidence-Based Mesh Extraction from 3D Gaussians</span></a>
-                                    <br>
-                                    <strong>Lukas Radl*</strong>,
-                                    <strong><a href="https://felixwindisch.github.io/">Felix Windisch*</a></strong>,
-                                    <strong><a href="https://scholar.google.com/citations?user=3yD4NZgAAAAJ&hl=en">Andreas Kurz*</a></strong>,
-                                    <a href="https://derthomy.github.io/">Thomas Köhler</a>,
-                                    <a href="https://steimich96.github.io/">Michael Steiner</a>,
-                                    <a href="https://www.markussteinberger.net/">Markus Steinberger</a>.
-                                    <br>
-                                    <em>ECCV</em>, 2026.
-                                    <p>
-                                        We introduce a confidence-based mesh extraction framework for 3DGS, demonstrating
-                                        state-of-the-art quality for unbounded surface reconstruction (w/o multi-view cues).
-                                    </p>
-                                    <div class="icon-bar">
-                                        <a class="ai-symbol" href="https://arxiv.org/pdf/2603.24725" title="Paper"><i class="fas fa-file-pdf "></i></a>
-                                        <a class="ai-symbol" href="https://r4dl.github.io/CoMe/" title="Webpage"><i class="fas fa-globe "></i></a>
-                                        <a class="ai-symbol" href="https://github.com/r4dl/CoMe" title="Code"><i class="fab fa-github "></i></a>
-                                        <a class="ai-symbol" href="https://youtu.be/dL-77OGCCjw" title="Video"><i class="fab fa-youtube "></i></a>
-                                        <a class="ai-symbol" href="https://cloud.tugraz.at/index.php/s/ysRAxopxHqfHxzn" title="Data"><i class="fas fa-database "></i></a>
-                                        <a class="ai-symbol" href="data/Radl2026CoMe.bib" title="Bibtex"><i class="fas fa-quote-right "></i></a>
-                                    </div>
-                                </td>
-                            </tr>
+<!-- #endregion -->
+<table
+    style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+    <tbody>
+<!-- #region CoMe -->
+<tr>
+    <td style="padding:20px;width:25%;vertical-align:middle">
+        <div class="one teaser">
+            <video class="two" src="ims/paper_stuff/cof/teaser.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+            <a href="https://r4dl.github.io/CoMe/"><img
+                    src="ims/paper_stuff/cof/teaser.png" width="100%" alt="Confidence-Based Mesh Extraction from 3D Gaussians" loading="lazy"></a>
+        </div>
+    </td>
+    <td width="75%" valign="middle">
+        <a href="https://r4dl.github.io/CoMe/"><span class="papertitle">Confidence-Based Mesh Extraction from 3D Gaussians</span></a>
+        <br>
+        <strong>Lukas Radl*</strong>,
+        <strong><a href="https://felixwindisch.github.io/">Felix Windisch*</a></strong>,
+        <strong><a href="https://scholar.google.com/citations?user=3yD4NZgAAAAJ&hl=en">Andreas Kurz*</a></strong>,
+        <a href="https://derthomy.github.io/">Thomas Köhler</a>,
+        <a href="https://steimich96.github.io/">Michael Steiner</a>,
+        <a href="https://www.markussteinberger.net/">Markus Steinberger</a>.
+        <br>
+        <em>ECCV</em>, 2026.
+        <p>
+            We introduce a confidence-based mesh extraction framework for 3DGS, demonstrating
+            state-of-the-art quality for unbounded surface reconstruction (w/o multi-view cues).
+        </p>
+        <div class="icon-bar">
+            <a class="ai-symbol" href="https://arxiv.org/pdf/2603.24725" title="Paper" aria-label="Paper"><i class="fas fa-file-pdf" aria-hidden="true"></i></a>
+            <a class="ai-symbol" href="https://r4dl.github.io/CoMe/" title="Webpage" aria-label="Webpage"><i class="fas fa-globe" aria-hidden="true"></i></a>
+            <a class="ai-symbol" href="https://github.com/r4dl/CoMe" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a>
+            <a class="ai-symbol" href="https://youtu.be/dL-77OGCCjw" title="Video" aria-label="Video"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a class="ai-symbol" href="https://cloud.tugraz.at/index.php/s/ysRAxopxHqfHxzn" title="Data" aria-label="Data"><i class="fas fa-database" aria-hidden="true"></i></a>
+            <a class="ai-symbol" href="data/Radl2026CoMe.bib" title="Bibtex" aria-label="Bibtex"><i class="fas fa-quote-right" aria-hidden="true"></i></a>
+        </div>
+    </td>
+</tr>
 <!-- #endregion -->
 <!-- #region LoD -->
-<tr onmouseover="setOpacity('lod_gif', '1')" onmouseout="setOpacity('lod_gif', '0')">
+<tr>
     <td style="padding:20px;width:25%;vertical-align:middle">
-        <div class="one">
-            <div class="two" id="lod_gif" style="opacity: 0;">
-                <a href="https://felixwindisch.github.io/ALoDOfGaussians/"><img
-                        src="ims/paper_stuff/lod/GIF_LOD_1.gif" width="100%"></a>
-            </div>
+        <div class="one teaser">
+            <video class="two" src="ims/paper_stuff/lod/GIF_LOD_1.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
             <a href="https://felixwindisch.github.io/ALoDOfGaussians/"><img
-                    src="ims/paper_stuff/lod/STILL_LoD_00000.png" width="100%"></a>
+                    src="ims/paper_stuff/lod/STILL_LoD_00000.png" width="100%" alt="A LoD of Gaussians: Out-of-Core Training and Rendering for Seamless Ultra-Large Scene Reconstruction" loading="lazy"></a>
         </div>
     </td>
     <td width="75%" valign="middle">
@@ -312,26 +311,23 @@
             We demonstrate ultra-large scale scene reconstruction with 3D Gaussian Splatting, leveraging external memory and SPTs for seamless training and rendering.
         </p>
         <div class="icon-bar">
-            <a class="ai-symbol" href="https://arxiv.org/pdf/2507.01110" title="Paper"><i class="fas fa-file-pdf "></i></a>
-            <a class="ai-symbol" href="https://felixwindisch.github.io/ALoDOfGaussians/" title="Webpage"><i class="fas fa-globe "></i></a>
-            <a class="ai-symbol" href="https://github.com/FelixWindisch/LoDOfGaussians" title="Code"><i class="fab fa-github "></i></a>
-            <a class="ai-symbol" href="https://youtu.be/5mRpZGSqoyg" title="Video"><i class="fab fa-youtube "></i></a>
-            <a class="ai-symbol" href="https://huggingface.co/datasets/mattia-durso/Uni10K" title="Data"><i class="fas fa-database "></i></a>
-            <a class="ai-symbol" href="data/Windisch2026LoD.bib" title="Bibtex"><i class="fas fa-quote-right "></i></a>
+            <a class="ai-symbol" href="https://arxiv.org/pdf/2507.01110" title="Paper" aria-label="Paper"><i class="fas fa-file-pdf" aria-hidden="true"></i></a>
+            <a class="ai-symbol" href="https://felixwindisch.github.io/ALoDOfGaussians/" title="Webpage" aria-label="Webpage"><i class="fas fa-globe" aria-hidden="true"></i></a>
+            <a class="ai-symbol" href="https://github.com/FelixWindisch/LoDOfGaussians" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a>
+            <a class="ai-symbol" href="https://youtu.be/5mRpZGSqoyg" title="Video" aria-label="Video"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a class="ai-symbol" href="https://huggingface.co/datasets/mattia-durso/Uni10K" title="Data" aria-label="Data"><i class="fas fa-database" aria-hidden="true"></i></a>
+            <a class="ai-symbol" href="data/Windisch2026LoD.bib" title="Bibtex" aria-label="Bibtex"><i class="fas fa-quote-right" aria-hidden="true"></i></a>
         </div>
     </td>
 </tr>
 <!-- #endregion -->
 <!-- #region DreamAnywhere -->
-                            <tr onmouseover="setOpacity('da_gif', '1')" onmouseout="setOpacity('da_gif', '0')">
+                            <tr>
                                 <td style="padding:20px;width:25%;vertical-align:middle">
-                                    <div class="one">
-                                        <div class="two" id="da_gif" style="opacity: 0;">
-                                            <a href=""><img
-                                                    src="ims/paper_stuff/dreamanywhere/teaser.gif" width="100%"></a>
-                                        </div>
-                                        <a href=""><img
-                                                src="ims/paper_stuff/dreamanywhere/teaser.png" width="100%"></a>
+                                    <div class="one teaser">
+                                        <video class="two" src="ims/paper_stuff/dreamanywhere/teaser.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+                                        <a href="https://dedoardo.github.io/projects/dreamanywhere/"><img
+                                                src="ims/paper_stuff/dreamanywhere/teaser.png" width="100%" alt="DreamAnywhere: Object-Centric Panoramic 3D Scene Generation" loading="lazy"></a>
                                     </div>
                                 </td>
                                 <td width="75%" valign="middle">
@@ -343,7 +339,7 @@
                                     <strong>Lukas Radl</strong>,
                                     <a href="https://scholar.google.com/citations?user=q3KITmQAAAAJ&hl=en">Thomas Deixelberger</a>,
                                     <a href="https://scholar.google.com/citations?user=VWNkvIwAAAAJ&hl=en">Stefan Ainetter</a>,
-                                    <a href="">Philipp Drescher</a>,
+                                    <a href="https://scholar.google.com/citations?user=Zh6I0IAAAAAJ&hl=en&oi=ao">Philipp Drescher</a>,
                                     <a href="https://scholar.google.com/citations?user=EuhG2YQAAAAJ&hl=en">Stefan Hauswiesner</a>,
                                     <a href="https://arnocoomans.be/">Arno Coomans</a>,
                                     <a href="https://scholar.google.com/citations?user=FZQdQiEAAAAJ&hl=en">Giacomo Nazzaro</a>,
@@ -356,31 +352,28 @@
                                         reconstructing and reinserting high-quality 3D objects.
                                     </p>
                                     <div class="icon-bar">
-                                        <a class="ai-symbol" href="https://arxiv.org/abs/2506.20367" title="Paper"><i class="fas fa-file-pdf "></i></a>
-                                        <a class="ai-symbol" href="https://dedoardo.github.io/projects/dreamanywhere/" title="Webpage"><i class="fas fa-globe "></i></a>
-                                        <i class="fab fa-github ai-symbol-hidden"></i>
-                                        <a class="ai-symbol" href="https://youtu.be/NdaVYCNGZmo" title="Video"><i class="fab fa-youtube "></i></a>
-                                        <!-- <a class="ai-symbol" href="" title="Video"><i class="fab fa-youtube "></i></a> -->
-                                        <i class="fas fa-database ai-symbol-hidden"></i>
-                                        <a class="ai-symbol" href="data/Dominici2026DA.bib" title="Bibtex"><i class="fas fa-quote-right "></i></a>
+                                        <a class="ai-symbol" href="https://arxiv.org/abs/2506.20367" title="Paper" aria-label="Paper"><i class="fas fa-file-pdf" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="https://dedoardo.github.io/projects/dreamanywhere/" title="Webpage" aria-label="Webpage"><i class="fas fa-globe" aria-hidden="true"></i></a>
+                                        <span class="ai-slot ai-symbol-hidden" aria-hidden="true"><i class="fab fa-github"></i></span>
+                                        <a class="ai-symbol" href="https://youtu.be/NdaVYCNGZmo" title="Video" aria-label="Video"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                                        <!-- <a class="ai-symbol" href="" title="Video" aria-label="Video"><i class="fab fa-youtube" aria-hidden="true"></i></a> -->
+                                        <span class="ai-slot ai-symbol-hidden" aria-hidden="true"><i class="fas fa-database"></i></span>
+                                        <a class="ai-symbol" href="data/Dominici2026DA.bib" title="Bibtex" aria-label="Bibtex"><i class="fas fa-quote-right" aria-hidden="true"></i></a>
                                     </div>
                                 </td>
                             </tr>
 <!-- #endregion -->
 <!-- #region SOF -->
-                            <tr onmouseover="setOpacity('sof_gif', '1')" onmouseout="setOpacity('sof_gif', '0')">
+                            <tr>
                                 <td style="padding:20px;width:25%;vertical-align:middle">
-                                    <div class="one">
-                                        <div class="two" id="sof_gif" style="opacity: 0;">
-                                            <a href="https://r4dl.github.io/SOF/"><img
-                                                    src="ims/paper_stuff/sof/teaser.gif" width="100%"></a>
-                                        </div>
+                                    <div class="one teaser">
+                                        <video class="two" src="ims/paper_stuff/sof/teaser.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
                                         <a href="https://r4dl.github.io/SOF/"><img
-                                                src="ims/paper_stuff/sof/STILL_SOF_00000.png" width="100%"></a>
+                                                src="ims/paper_stuff/sof/STILL_SOF_00000.png" width="100%" alt="SOF: Sorted Opacity Fields for Fast Unbounded Surface Reconstruction" loading="lazy"></a>
                                     </div>
                                 </td>
                                 <td width="75%" valign="middle">
-                                    <a href="/"><span class="papertitle">SOF: Sorted Opacity Fields for Fast Unbounded Surface Reconstruction</span></a>
+                                    <a href="https://r4dl.github.io/SOF/"><span class="papertitle">SOF: Sorted Opacity Fields for Fast Unbounded Surface Reconstruction</span></a>
                                     <br>
                                     <strong>Lukas Radl</strong>,
                                     <a href="https://felixwindisch.github.io">Felix Windisch</a>,
@@ -396,28 +389,23 @@
                                         to enable rapid extraction of unbounded meshes from 3D Gaussians.
                                     </p>
                                     <div class="icon-bar">
-                                        <a class="ai-symbol" href="https://www.arxiv.org/pdf/2506.19139" title="Paper"><i class="fas fa-file-pdf "></i></a>
-                                        <a class="ai-symbol" href="https://r4dl.github.io/SOF" title="Webpage"><i class="fas fa-globe "></i></a>
-                                        <a class="ai-symbol" href="https://github.com/r4dl/SOF" title="Code"><i class="fab fa-github "></i></a>
-                                        <a class="ai-symbol" href="https://youtu.be/8hppeNPVu7Q" title="Video"><i class="fab fa-youtube "></i></a>
-                                        <a class="ai-symbol" href="https://cloud.tugraz.at/index.php/s/ZEs5rje9rs2TpEo" title="Data"><i class="fas fa-database "></i></a>
-                                        <a class="ai-symbol" href="data/Radl2025SOF.bib" title="Bibtex"><i class="fas fa-quote-right "></i></a>
+                                        <a class="ai-symbol" href="https://www.arxiv.org/pdf/2506.19139" title="Paper" aria-label="Paper"><i class="fas fa-file-pdf" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="https://r4dl.github.io/SOF" title="Webpage" aria-label="Webpage"><i class="fas fa-globe" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="https://github.com/r4dl/SOF" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="https://youtu.be/8hppeNPVu7Q" title="Video" aria-label="Video"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="https://cloud.tugraz.at/index.php/s/ZEs5rje9rs2TpEo" title="Data" aria-label="Data"><i class="fas fa-database" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="data/Radl2025SOF.bib" title="Bibtex" aria-label="Bibtex"><i class="fas fa-quote-right" aria-hidden="true"></i></a>
                                     </div>
                                 </td>
                             </tr>
 <!-- #endregion -->
                             <!-- #region Splintercell -->
-                            <tr onmouseover="setOpacity('splintercell_gif', '1')"
-                                onmouseout="setOpacity('splintercell_gif', '0')">
+                            <tr>
                                 <td style="padding:20px;width:25%;vertical-align:middle">
-                                    <div class="one">
-                                        <div class="two" id="splintercell_gif" style="opacity: 0;">
-                                            <a href="https://derthomy.github.io/ImageBasedSpatioTemporalInterpolation/"><img
-                                                    src="ims/paper_stuff/splintercell/splintercell2.gif"
-                                                    width="100%"></a>
-                                        </div>
+                                    <div class="one teaser">
+                                        <video class="two" src="ims/paper_stuff/splintercell/splintercell2.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
                                         <a href="https://derthomy.github.io/ImageBasedSpatioTemporalInterpolation/"><img
-                                                src="ims/paper_stuff/splintercell/splintercell.png" width="100%"></a>
+                                                src="ims/paper_stuff/splintercell/splintercell.png" width="100%" alt="Image-Based Spatio-Temporal Interpolation for Split Rendering" loading="lazy"></a>
                                     </div>
                                 </td>
                                 <td width="75%" valign="middle">
@@ -431,7 +419,7 @@
                                             Köhler*</a></strong>,
                                     <strong>Lukas Radl</strong>,
                                     <a href="https://scholar.google.com/citations?user=z67HnEwAAAAJ&hl=en">Brian
-                                        Budge</a>.
+                                        Budge</a>,
                                     <a href="https://www.markussteinberger.net/">Markus Steinberger</a>.
                                     <br>
                                     <em>Computer Graphics Forum</em>, 2025.
@@ -444,35 +432,31 @@
                                     <div class="icon-bar">
                                         <a class="ai-symbol"
                                             href="https://derthomy.github.io/ImageBasedSpatioTemporalInterpolation/static/paper/Image_Based_Spatio_Temporal_Interpolation_for_Split_Rendering.pdf"
-                                            title="Paper"><i class="fas fa-file-pdf "></i></a>
+                                            title="Paper" aria-label="Paper"><i class="fas fa-file-pdf" aria-hidden="true"></i></a>
                                         <a class="ai-symbol"
                                             href="https://derthomy.github.io/ImageBasedSpatioTemporalInterpolation/"
-                                            title="Webpage"><i class="fas fa-globe "></i></a>
+                                            title="Webpage" aria-label="Webpage"><i class="fas fa-globe" aria-hidden="true"></i></a>
                                         <a class="ai-symbol"
                                             href="https://github.com/DerThomy/ImageBasedSpatioTemporalInterpolation"
-                                            title="Code"><i class="fab fa-github "></i></a>
+                                            title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a>
                                         <a class="ai-symbol" href="https://www.youtube.com/watch?v=IBHKeBGDHVg"
-                                            title="Video"><i class="fab fa-youtube "></i></a>
+                                            title="Video" aria-label="Video"><i class="fab fa-youtube" aria-hidden="true"></i></a>
                                         <a class="ai-symbol"
                                             href="https://drive.google.com/file/d/1U4uUS6L-rxr1jFrJ-b991SQP63G10hkA/view"
-                                            title="Data"><i class="fas fa-database "></i></a>
-                                        <a class="ai-symbol" href="data/Steiner2025ImageBased.bib" title="Bibtex"><i
+                                            title="Data" aria-label="Data"><i class="fas fa-database" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="data/Steiner2025ImageBased.bib" title="Bibtex" aria-label="Bibtex"><i
                                                 class="fas fa-quote-right "></i></a>
                                     </div>
                                 </td>
                             </tr>
                             <!-- #endregion -->
                             <!-- #region AAA-Gaussians -->
-                            <tr onmouseover="setOpacity('aaa_gif', '1')" onmouseout="setOpacity('aaa_gif', '0')">
+                            <tr>
                                 <td style="padding:20px;width:25%;vertical-align:middle">
-                                    <div class="one">
-                                        <div class="two" id="aaa_gif" style="opacity: 0;">
-                                            <a href="https://derthomy.github.io/AAA-Gaussians/"><img
-                                                    src="ims/paper_stuff/aaagaussians/bicycle_full_filter.gif"
-                                                    width="100%"></a>
-                                        </div>
+                                    <div class="one teaser">
+                                        <video class="two" src="ims/paper_stuff/aaagaussians/bicycle_full_filter.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
                                         <a href="https://derthomy.github.io/AAA-Gaussians/"><img
-                                                src="ims/paper_stuff/aaagaussians/aaa-gaussians.png" width="100%"></a>
+                                                src="ims/paper_stuff/aaagaussians/aaa-gaussians.png" width="100%" alt="AAA-Gaussians: Anti-Aliased and Artifact-Free 3D Gaussian Rendering" loading="lazy"></a>
                                     </div>
                                 </td>
                                 <td width="75%" valign="middle">
@@ -501,33 +485,29 @@
                                     <div class="icon-bar">
                                         <a class="ai-symbol"
                                             href="https://derthomy.github.io/AAA-Gaussians/static/paper/AAA-Gaussians.pdf"
-                                            title="Paper"><i class="fas fa-file-pdf "></i></a>
+                                            title="Paper" aria-label="Paper"><i class="fas fa-file-pdf" aria-hidden="true"></i></a>
                                         <a class="ai-symbol" href="https://derthomy.github.io/AAA-Gaussians"
-                                            title="Webpage"><i class="fas fa-globe "></i></a>
+                                            title="Webpage" aria-label="Webpage"><i class="fas fa-globe" aria-hidden="true"></i></a>
                                         <a class="ai-symbol" href="https://github.com/DerThomy/AAA-Gaussians"
-                                            title="Code"><i class="fab fa-github "></i></a>
+                                            title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a>
                                         <a class="ai-symbol" href="https://www.youtube.com/watch?v=KEwxiN7zj7I&t=1s"
-                                            title="Video"><i class="fab fa-youtube "></i></a>
+                                            title="Video" aria-label="Video"><i class="fab fa-youtube" aria-hidden="true"></i></a>
                                         <a class="ai-symbol"
                                             href="https://cloud.tugraz.at/index.php/s/fsDoKofW4T63xN2?openfile=true"
-                                            title="Data"><i class="fas fa-database "></i></a>
-                                        <a class="ai-symbol" href="data/Steiner2025AAA.bib" title="Bibtex"><i
+                                            title="Data" aria-label="Data"><i class="fas fa-database" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="data/Steiner2025AAA.bib" title="Bibtex" aria-label="Bibtex"><i
                                                 class="fas fa-quote-right "></i></a>
                                     </div>
                                 </td>
                             </tr>
                             <!-- #endregion -->
                             <!-- #region VRSplat -->
-                            <tr onmouseover="setOpacity('vrsplat_gif', '1')"
-                                onmouseout="setOpacity('vrsplat_gif', '0')">
+                            <tr>
                                 <td style="padding:20px;width:25%;vertical-align:middle">
-                                    <div class="one">
-                                        <div class="two" id="vrsplat_gif" style="opacity: 0;">
-                                            <a href="https://ceka.cc/VRSplat/"><img
-                                                    src="ims/paper_stuff/vrsplat/vrsplat.gif" width="100%"></a>
-                                        </div>
+                                    <div class="one teaser">
+                                        <video class="two" src="ims/paper_stuff/vrsplat/vrsplat.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
                                         <a href="https://ceka.cc/VRSplat/"><img
-                                                src="ims/paper_stuff/vrsplat/vrsplat.png" width="100%"></a>
+                                                src="ims/paper_stuff/vrsplat/vrsplat.png" width="100%" alt="VRSplat: Fast and Robust Gaussian Splatting for Virtual Reality" loading="lazy"></a>
                                     </div>
                                 </td>
                                 <td width="75%" valign="middle">
@@ -539,7 +519,7 @@
                                             Tu</a></strong>,
                                     <strong>Lukas Radl</strong>,
                                     <a href="https://steimich96.github.io">Michael Steiner</a>,
-                                    <a href="https://www.markussteinberger.net/">Markus Steinberger</a>.
+                                    <a href="https://www.markussteinberger.net/">Markus Steinberger</a>,
                                     <a href="https://snosixtyboo.github.io/">Bernhard Kerbl</a>,
                                     <a href="http://www.cs.cmu.edu/~ftorre/">Fernando de la Torre</a>.
                                     <br>
@@ -550,34 +530,29 @@
                                         HMDs.
                                     </p>
                                     <div class="icon-bar">
-                                        <a class="ai-symbol" href="https://arxiv.org/pdf/2505.10144" title="Paper"><i
+                                        <a class="ai-symbol" href="https://arxiv.org/pdf/2505.10144" title="Paper" aria-label="Paper"><i
                                                 class="fas fa-file-pdf "></i></a>
-                                        <a class="ai-symbol" href="https://ceka.cc/VRSplat/" title="Webpage"><i
+                                        <a class="ai-symbol" href="https://ceka.cc/VRSplat/" title="Webpage" aria-label="Webpage"><i
                                                 class="fas fa-globe "></i></a>
-                                        <a class="ai-symbol" href="https://github.com/Cekavis/VRSplat" title="Code"><i
+                                        <a class="ai-symbol" href="https://github.com/Cekavis/VRSplat" title="Code" aria-label="Code"><i
                                                 class="fab fa-github "></i></a>
                                         <a class="ai-symbol"
                                             href="https://www.youtube.com/watch?si=jiPSO28wk686r4kZ&v=NS9epwIQ_mc&feature=youtu.be"
-                                            title="Video"><i class="fab fa-youtube "></i></a>
-                                        <i class="fas fa-database ai-symbol-hidden"></i>
-                                        <a class="ai-symbol" href="data/Tu2025VRsplat.bib" title="Bibtex"><i
+                                            title="Video" aria-label="Video"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                                        <span class="ai-slot ai-symbol-hidden" aria-hidden="true"><i class="fas fa-database"></i></span>
+                                        <a class="ai-symbol" href="data/Tu2025VRsplat.bib" title="Bibtex" aria-label="Bibtex"><i
                                                 class="fas fa-quote-right "></i></a>
                                     </div>
                                 </td>
                             </tr>
                             <!-- #endregion -->
                             <!-- #region FruVoCa -->
-                            <tr onmouseover="setOpacity('frustumvolume_gif', '1')"
-                                onmouseout="setOpacity('frustumvolume_gif', '0')">
+                            <tr>
                                 <td style="padding:20px;width:25%;vertical-align:middle">
-                                    <div class="one">
-                                        <div class="two" id="frustumvolume_gif" style="opacity: 0;">
-                                            <a href="https://steimich96.github.io/FrustumVolumeCaching/"><img
-                                                    src="ims/paper_stuff/frustumvolume/frustum2024.gif"
-                                                    width="100%"></a>
-                                        </div>
+                                    <div class="one teaser">
+                                        <video class="two" src="ims/paper_stuff/frustumvolume/frustum2024.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
                                         <a href="https://steimich96.github.io/FrustumVolumeCaching/"><img
-                                                src="ims/paper_stuff/frustumvolume/square_teaser.png" width="100%"></a>
+                                                src="ims/paper_stuff/frustumvolume/square_teaser.png" width="100%" alt="Frustum Volume Caching for Accelerated NeRF Rendering" loading="lazy"></a>
                                     </div>
                                 </td>
                                 <td width="75%" valign="middle">
@@ -599,32 +574,28 @@
                                     </p>
                                     <div class="icon-bar">
                                         <a class="ai-symbol" href="https://dl.acm.org/doi/pdf/10.1145/3675370"
-                                            title="Paper"><i class="fas fa-file-pdf "></i></a>
+                                            title="Paper" aria-label="Paper"><i class="fas fa-file-pdf" aria-hidden="true"></i></a>
                                         <a class="ai-symbol" href="https://steimich96.github.io/FrustumVolumeCaching/"
-                                            title="Webpage"><i class="fas fa-globe "></i></a>
+                                            title="Webpage" aria-label="Webpage"><i class="fas fa-globe" aria-hidden="true"></i></a>
                                         <a class="ai-symbol" href="https://github.com/steimich96/FrustumVolumeCaching"
-                                            title="Code"><i class="fab fa-github "></i></a>
-                                        <a class="ai-symbol" href="https://youtu.be/zCjIYewmeaQ" title="Video"><i
+                                            title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="https://youtu.be/zCjIYewmeaQ" title="Video" aria-label="Video"><i
                                                 class="fab fa-youtube "></i></a>
                                         <a class="ai-symbol" href="https://cloud.tugraz.at/index.php/s/yL4TG3dyXGoNb6N"
-                                            title="Data"><i class="fas fa-database "></i></a>
-                                        <a class="ai-symbol" href="data/Steiner2024Frustum.bib" title="Bibtex"><i
+                                            title="Data" aria-label="Data"><i class="fas fa-database" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="data/Steiner2024Frustum.bib" title="Bibtex" aria-label="Bibtex"><i
                                                 class="fas fa-quote-right "></i></a>
                                     </div>
                                 </td>
                             </tr>
                             <!-- #endregion -->
                             <!-- #region StopThePop -->
-                            <tr onmouseover="setOpacity('stopthepop_gif', '1')"
-                                onmouseout="setOpacity('stopthepop_gif', '0')">
+                            <tr>
                                 <td style="padding:20px;width:25%;vertical-align:middle">
-                                    <div class="one">
-                                        <div class="two" id="stopthepop_gif" style="opacity: 0;">
-                                            <a href="https://r4dl.github.io/StopThePop/"><img
-                                                    src="ims/paper_stuff/stp/stp.gif" width="100%"></a>
-                                        </div>
+                                    <div class="one teaser">
+                                        <video class="two" src="ims/paper_stuff/stp/stp.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
                                         <a href="https://r4dl.github.io/StopThePop/"><img
-                                                src="ims/paper_stuff/stp/stp.jpg" width="100%"></a>
+                                                src="ims/paper_stuff/stp/stp.jpg" width="100%" alt="StopThePop: Sorted Gaussian Splatting for View-Consistent Real-time Rendering" loading="lazy"></a>
                                     </div>
                                 </td>
                                 <td width="75%" valign="middle">
@@ -651,32 +622,28 @@
                                     </p>
                                     <div class="icon-bar">
                                         <a class="ai-symbol" href="https://arxiv.org/pdf/2402.00525.pdf"
-                                            title="Paper"><i class="fas fa-file-pdf "></i></a>
+                                            title="Paper" aria-label="Paper"><i class="fas fa-file-pdf" aria-hidden="true"></i></a>
                                         <a class="ai-symbol" href="https://r4dl.github.io/StopThePop/"
-                                            title="Webpage"><i class="fas fa-globe "></i></a>
-                                        <a class="ai-symbol" href="https://github.com/r4dl/StopThePop" title="Code"><i
+                                            title="Webpage" aria-label="Webpage"><i class="fas fa-globe" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="https://github.com/r4dl/StopThePop" title="Code" aria-label="Code"><i
                                                 class="fab fa-github "></i></a>
-                                        <a class="ai-symbol" href="https://youtu.be/EmcXtHYhigk" title="Video"><i
+                                        <a class="ai-symbol" href="https://youtu.be/EmcXtHYhigk" title="Video" aria-label="Video"><i
                                                 class="fab fa-youtube "></i></a>
                                         <a class="ai-symbol" href="https://cloud.tugraz.at/index.php/s/xXzQBsKBSMPPMr6"
-                                            title="Data"><i class="fas fa-database "></i></a>
-                                        <a class="ai-symbol" href="data/Radl2024StopThePop.bib" title="Bibtex"><i
+                                            title="Data" aria-label="Data"><i class="fas fa-database" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="data/Radl2024StopThePop.bib" title="Bibtex" aria-label="Bibtex"><i
                                                 class="fas fa-quote-right "></i></a>
                                     </div>
                                 </td>
                             </tr>
                             <!-- #endregion -->
                             <!-- #region LAENeRF -->
-                            <tr onmouseover="setOpacity('laenerf_gif', '1')"
-                                onmouseout="setOpacity('laenerf_gif', '0')">
+                            <tr>
                                 <td style="padding:20px;width:25%;vertical-align:middle">
-                                    <div class="one">
-                                        <div class="two" id="laenerf_gif" style="opacity: 0;">
-                                            <a href="https://r4dl.github.io/LAENeRF/"><img
-                                                    src="ims/paper_stuff/laenerf/laenerf.gif" width="100%"></a>
-                                        </div>
+                                    <div class="one teaser">
+                                        <video class="two" src="ims/paper_stuff/laenerf/laenerf.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
                                         <a href="https://r4dl.github.io/LAENeRF/"><img
-                                                src="ims/paper_stuff/laenerf/laenerf.png" width="100%"></a>
+                                                src="ims/paper_stuff/laenerf/laenerf.png" width="100%" alt="LAENeRF: Local Appearance Editing for Neural Radiance Fields" loading="lazy"></a>
                                     </div>
                                 </td>
                                 <td width="75%" valign="middle">
@@ -700,32 +667,29 @@
                                     </p>
                                     <div class="icon-bar">
                                         <a class="ai-symbol" href="https://arxiv.org/pdf/2312.09913.pdf"
-                                            title="Paper"><i class="fas fa-file-pdf "></i></a>
-                                        <a class="ai-symbol" href="https://r4dl.github.io/LAENeRF/" title="Webpage"><i
+                                            title="Paper" aria-label="Paper"><i class="fas fa-file-pdf" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="https://r4dl.github.io/LAENeRF/" title="Webpage" aria-label="Webpage"><i
                                                 class="fas fa-globe "></i></a>
-                                        <a class="ai-symbol" href="https://github.com/r4dl/LAENeRF" title="Code"><i
+                                        <a class="ai-symbol" href="https://github.com/r4dl/LAENeRF" title="Code" aria-label="Code"><i
                                                 class="fab fa-github "></i></a>
                                         <a class="ai-symbol" href="https://www.youtube.com/watch?v=HwQ1x0Fb2Qc"
-                                            title="Video"><i class="fab fa-youtube "></i></a>
+                                            title="Video" aria-label="Video"><i class="fab fa-youtube" aria-hidden="true"></i></a>
                                         <a class="ai-symbol"
                                             href="https://drive.google.com/file/d/1y8e2q-6HJz2YcBoWqZJl9OR3NhMYVPgT/view?usp=sharing"
-                                            title="Data"><i class="fas fa-database "></i></a>
-                                        <a class="ai-symbol" href="data/Radl2023LAENeRF.bib" title="Bibtex"><i
+                                            title="Data" aria-label="Data"><i class="fas fa-database" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="data/Radl2023LAENeRF.bib" title="Bibtex" aria-label="Bibtex"><i
                                                 class="fas fa-quote-right "></i></a>
                                     </div>
                                 </td>
                             </tr>
                             <!-- #endregion -->
                             <!-- #region NeRF Internals -->
-                            <tr onmouseover="setOpacity('act_gif', '1')" onmouseout="setOpacity('act_gif', '0')">
+                            <tr>
                                 <td style="padding:20px;width:25%;vertical-align:middle">
-                                    <div class="one">
-                                        <div class="two" id="act_gif" style="opacity: 0;">
-                                            <a href="https://r4dl.github.io/nerfinternals/"><img
-                                                    src="ims/paper_stuff/nerfinternals/activation.gif" width="100%"></a>
-                                        </div>
+                                    <div class="one teaser">
+                                        <video class="two" src="ims/paper_stuff/nerfinternals/activation.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
                                         <a href="https://r4dl.github.io/nerfinternals/"><img
-                                                src="ims/paper_stuff/nerfinternals/activation.png" width="100%"></a>
+                                                src="ims/paper_stuff/nerfinternals/activation.png" width="100%" alt="Analyzing the Internals of Neural Radiance Fields" loading="lazy"></a>
                                     </div>
                                 </td>
                                 <td width="75%" valign="middle">
@@ -747,16 +711,16 @@
                                     </p>
                                     <div class="icon-bar">
                                         <a class="ai-symbol" href="https://arxiv.org/pdf/2306.00696.pdf"
-                                            title="Paper"><i class="fas fa-file-pdf "></i></a>
+                                            title="Paper" aria-label="Paper"><i class="fas fa-file-pdf" aria-hidden="true"></i></a>
                                         <a class="ai-symbol" href="https://r4dl.github.io/nerfinternals/"
-                                            title="Webpage"><i class="fas fa-globe "></i></a>
+                                            title="Webpage" aria-label="Webpage"><i class="fas fa-globe" aria-hidden="true"></i></a>
                                         <a class="ai-symbol" href="https://github.com/r4dl/nerfinternals"
-                                            title="Code"><i class="fab fa-github "></i></a>
-                                        <i class="fab fa-youtube ai-symbol-hidden"></i>
+                                            title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a>
+                                        <span class="ai-slot ai-symbol-hidden" aria-hidden="true"><i class="fab fa-youtube"></i></span>
                                         <a class="ai-symbol"
                                             href="https://drive.google.com/file/d/1whGVEQ-LvpsgYZGxQvOA5tYcJ8N_sc-9/view"
-                                            title="Data"><i class="fas fa-database "></i></a>
-                                        <a class="ai-symbol" href="data/Radl2023Analyzing.bib" title="Bibtex"><i
+                                            title="Data" aria-label="Data"><i class="fas fa-database" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="data/Radl2023Analyzing.bib" title="Bibtex" aria-label="Bibtex"><i
                                                 class="fas fa-quote-right "></i></a>
                                     </div>
                                 </td>
@@ -765,7 +729,7 @@
                             <!-- #region AVT -->
                             <tr>
                                 <td style="padding:20px;width:25%;vertical-align:middle">
-                                    <img src="ims/paper_stuff/avt/aorta.png" alt="clean-usnob" width="160" height="160">
+                                    <img src="ims/paper_stuff/avt/aorta.png" alt="Aortic vessel tree segmentation from a CTA scan" width="160" height="160">
                                 </td>
                                 <td width="75%" valign="middle">
                                     <span class="papertitle">AVT: Multicenter aortic vessel tree CTA dataset collection
@@ -790,14 +754,14 @@
                                     <div class="icon-bar">
                                         <a class="ai-symbol"
                                             href="https://www.sciencedirect.com/science/article/pii/S2352340922000130"
-                                            title="Paper"><i class="fas fa-file-pdf "></i></a>
-                                        <i class="fas fa-globe ai-symbol-hidden"></i>
-                                        <i class="fab fa-github ai-symbol-hidden"></i>
-                                        <i class="fab fa-youtube ai-symbol-hidden"></i>
+                                            title="Paper" aria-label="Paper"><i class="fas fa-file-pdf" aria-hidden="true"></i></a>
+                                        <span class="ai-slot ai-symbol-hidden" aria-hidden="true"><i class="fas fa-globe"></i></span>
+                                        <span class="ai-slot ai-symbol-hidden" aria-hidden="true"><i class="fab fa-github"></i></span>
+                                        <span class="ai-slot ai-symbol-hidden" aria-hidden="true"><i class="fab fa-youtube"></i></span>
                                         <a class="ai-symbol"
                                             href="https://figshare.com/articles/dataset/Aortic_Vessel_Tree_AVT_CTA_Datasets_and_Segmentations/14806362"
-                                            title="Data"><i class="fas fa-database "></i></a>
-                                        <a class="ai-symbol" href="data/Radl2022AVT.bib" title="Bibtex"><i
+                                            title="Data" aria-label="Data"><i class="fas fa-database" aria-hidden="true"></i></a>
+                                        <a class="ai-symbol" href="data/Radl2022AVT.bib" title="Bibtex" aria-label="Bibtex"><i
                                                 class="fas fa-quote-right "></i></a>
                                     </div>
                                 </td>
@@ -893,6 +857,7 @@
                 </td>
             </tr>
     </table>
+    </main>
     <script src="script.js"></script>
 </body>
 
